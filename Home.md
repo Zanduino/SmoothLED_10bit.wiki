@@ -39,5 +39,3 @@ Any PWM value where the program slowdown is >1000% (meaning the program is 10x s
 
 ## Documentation
 The documentation has been done using Doxygen and can be found at [doxygen documentation](https://Zanduino.github.io/SmoothLED/html/index.html)
-
-[![Zanshin Logo](https://zanduino.github.io/Images/zanshinkanjitiny.gif) <img src="https://zanduino.github.io/Images/zanshintext.gif" width="75"/>](https://zanduino.github.io)
