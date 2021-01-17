@@ -1,4 +1,4 @@
-## begin({pin number},[{invert}]);
+## begin( {pin number} [, {invert}] );
 
 The begin() function is called by passing the Arduino pin number that the LED is attached to. The second parameter is optional, it is a boolean value that can be set to INVERT_LED (true) or NO_INVERT_LED (false). Normally a value of 0 denotes "OFF" and a value of 1023 denotes 100% "ON", but LEDs can be connected so that these values are inverted.
 
