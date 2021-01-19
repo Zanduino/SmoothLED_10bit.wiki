@@ -12,5 +12,4 @@
 
 
 ## Example Programs
-[Builtin_LED_Demo.ino](https://github.com/Zanduino/SmoothLED/wiki/Builtin_LED_Demo.ino)  
-[Development.ino](https://github.com/Zanduino/SmoothLED/wiki/Development.ino)  
+[Builtin_LED_Demo.ino](https://github.com/Zanduino/SmoothLED/wiki/Builtin_LED_Demo.ino)   
