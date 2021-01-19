@@ -1,7 +1,8 @@
 ## Overview
 [Overview](https://github.com/Zanduino/SmoothLED/wiki)  
 [Installation](https://github.com/Zanduino/SmoothLED/wiki/Installation)  
-[Class Instantiation](https://github.com/Zanduino/SmoothLED/wiki/Class-Instantiation)
+[Class Instantiation](https://github.com/Zanduino/SmoothLED/wiki/Class-Instantiation)    
+[CPU Consumption](https://github.com/Zanduino/SmoothLED/wiki/CPU Consumption)    
 
 ## Public Functions
 [begin()](https://github.com/Zanduino/SmoothLED/wiki/begin())  
