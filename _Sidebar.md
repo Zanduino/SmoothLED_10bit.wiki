@@ -3,7 +3,7 @@
 [Installation](https://github.com/Zanduino/SmoothLED/wiki/Installation)  
 [Class Instantiation](https://github.com/Zanduino/SmoothLED/wiki/Class-Instantiation)  
 [CPU Consumption](https://github.com/Zanduino/SmoothLED/wiki/CPU-Consumption)  
-[CIE 1931 compensation](https://github.com/Zanduino/SmoothLED/wiki/CIE1931)  
+[CIE 1931 Compensation](https://github.com/Zanduino/SmoothLED/wiki/CIE1931-Compensation)  
 
 ## Public Functions
 [begin()](https://github.com/Zanduino/SmoothLED/wiki/begin())  
