@@ -4,6 +4,10 @@ This function defines the LED refresh rate, defaulting to 30Hz.  Since the PWM i
 
 Although the hertz() function can be called with any instance, the value is global - all LEDs use the same hertz rate and the Hz rate is always set to the value in the most recent call to the hertz() function.
 
+The routine uses the following formula to compute the highest legal Hertz value; any values higher (or 0) will result in using this value:
+
+`Maximum Hertz = 120Hz - (10 * {number of LEDs});`
+
 The following chart shows how much CPU is used for some typical configurations. 
 
 ##### Program slowdown chart for a 16MHz Arduino:<br>(all pins at 50% duty cycle)
