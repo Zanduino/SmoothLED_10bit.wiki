@@ -13,3 +13,4 @@
 
 ## Example Programs
 [Builtin_LED_Demo.ino](https://github.com/Zanduino/SmoothLED/wiki/Builtin_LED_Demo.ino)   
+[Tri-color-LED.ino](https://github.com/Zanduino/SmoothLED/wiki/Tri-color-LED.ino)   
