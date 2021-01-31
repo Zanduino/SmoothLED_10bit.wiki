@@ -1,6 +1,6 @@
 ## smoothLED();
 
-The smoothLED class instantiation has no parameters, the LED isn't initialized until the [begin()](https://github.com/Zanduino/SmoothLED/wiki/begin()) method is called. One instance of the class is declared for each LED, as many as there are pins on the Arduino.
+The smoothLED class instantiation has no parameters, the LED isn't initialized until the [begin()](https://github.com/Zanduino/SmoothLED_10bit/wiki/begin()) method is called. One instance of the class is declared for each LED, as many as there are pins on the Arduino.
 
 ***
 
