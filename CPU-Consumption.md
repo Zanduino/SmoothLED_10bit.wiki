@@ -4,7 +4,7 @@ The ATMega microprocessors are 8-bit systems driven at 16MHz so there aren't all
 
 Most of the time this is not an issue, since often programs are waiting using calls to "delay()" or are cycling in loops and polling. In those cases the overhead for this library will not be noticed. But time-critical sketches are at risk of not working correctly while there are one or more LEDs that are actively doing PWM.  The library will switch off the expensive interrupt on TIMER1 if the LEDs are either ON or OFF, since that doesn't require any work.
 
-Setting the [hertz()](https://github.com/Zanduino/SmoothLED/wiki/hertz()) helps quite a bit, but unfortunately low PWM values at low hertz values introduces very noticeable flickering. Hence it makes sense to play with this setting in your application to find the lowest [hertz()](https://github.com/Zanduino/SmoothLED/wiki/hertz()) value where no flickering is visible.
+Setting the [hertz()](https://github.com/Zanduino/SmoothLED_10bit/wiki/hertz()) helps quite a bit, but unfortunately low PWM values at low hertz values introduces very noticeable flickering. Hence it makes sense to play with this setting in your application to find the lowest [hertz()](https://github.com/Zanduino/SmoothLED_10bit/wiki/hertz()) value where no flickering is visible.
 
 The chart below shows how an active program would be slowed down with active PWM on LEDs. With multiple LEDs the number of them which have PWM values doesn't affect the performance significantly.  The slowdown chart percentages are in percent slowdown, so a 100% slowdown means that the program runs double as long.
 
